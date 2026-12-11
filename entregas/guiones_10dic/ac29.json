@@ -1,0 +1,117 @@
+{
+ "id": "ac29",
+ "titulo": "La Navidad en que dos ejércitos enemigos dejaron de disparar",
+ "estilo": "fotos",
+ "fondo": "foto",
+ "musica": "pulso_tranquilo",
+ "nota_cifras": "Tregua de Navidad, 24-25 dic 1914, Frente Occidental (Flandes, Bélgica). No oficial; soldados británicos y alemanes cantaron villancicos (Stille Nacht), intercambiaron comida/tabaco, enterraron muertos; hay relatos de partidos de fútbol (discutidos). Alto mando la prohibió después; no se repitió a esa escala. Fuentes: Imperial War Museum, Wikipedia 'Christmas truce'.",
+ "frases": [
+  {
+   "voz": "En la Navidad de 1914, en plena guerra, dos ejércitos enemigos dejaron de disparar.",
+   "v": {
+    "t": "gancho",
+    "big": "1914",
+    "unidad": "LA TREGUA DE NAVIDAD",
+    "sub": ""
+   },
+   "foto": {
+    "buscar": "world war one trench"
+   }
+  },
+  {
+   "voz": "Bélgica. Las trincheras alemanas y británicas estaban tan cerca que se oían hablar.",
+   "v": {
+    "t": "fecha",
+    "anio": 1914,
+    "desde": 1900,
+    "label": "Flandes, Bélgica"
+   },
+   "foto": {
+    "buscar": "trench mud soldiers 1914"
+   }
+  },
+  {
+   "voz": "La noche del 24 de diciembre, los alemanes pusieron velas en sus trincheras.",
+   "v": {
+    "t": "texto",
+    "txt": "24 de diciembre.<br><b>Velas en la trinchera.</b>"
+   },
+   "foto": {
+    "buscar": "candles night"
+   }
+  },
+  {
+   "voz": "Y empezaron a cantar «Noche de paz». Del otro lado, los británicos respondieron con sus villancicos.",
+   "v": {
+    "t": "texto",
+    "txt": "«Noche de paz»"
+   },
+   "foto": {
+    "buscar": "choir singing old photo"
+   }
+  },
+  {
+   "voz": "Al amanecer, algunos salieron a la tierra de nadie. Sin armas.",
+   "v": {
+    "t": "texto",
+    "txt": "Tierra de nadie.<br><span style='color:#f2b544'>Sin armas.</span>"
+   },
+   "foto": {
+    "buscar": "foggy field winter"
+   }
+  },
+  {
+   "voz": "Se dieron la mano, cambiaron chocolate, tabaco y botones. Y enterraron juntos a sus muertos.",
+   "v": {
+    "t": "texto",
+    "txt": "Chocolate, tabaco<br><b>y la mano.</b>"
+   },
+   "foto": {
+    "buscar": "christmas truce 1914"
+   }
+  },
+  {
+   "voz": "Hay relatos de que hasta jugaron fútbol entre las trincheras.",
+   "v": {
+    "t": "texto",
+    "txt": "¿Un partido de <b>fútbol</b>?"
+   },
+   "foto": {
+    "buscar": "old leather football"
+   }
+  },
+  {
+   "voz": "A los generales no les gustó. Al año siguiente lo prohibieron.",
+   "v": {
+    "t": "documento",
+    "txt": "«Prohibido confraternizar»"
+   },
+   "foto": {
+    "buscar": "old military order document"
+   }
+  },
+  {
+   "voz": "La guerra duró cuatro años más. Pero esa Navidad, por unas horas, fueron solo hombres.",
+   "v": {
+    "t": "texto",
+    "txt": "Por unas horas,<br><span style='color:#f2b544'>solo hombres.</span>"
+   },
+   "foto": {
+    "buscar": "war memorial cross"
+   }
+  },
+  {
+   "voz": "¿Tú habrías salido de la trinchera? Sígueme para más historias reales.",
+   "v": {
+    "t": "cierre",
+    "pregunta": "¿Tú habrías salido?"
+   },
+   "foto": {
+    "buscar": "christmas candle dark"
+   }
+  }
+ ],
+ "canal": "ayercontado",
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "+4%"
+}

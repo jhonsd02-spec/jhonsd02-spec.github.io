@@ -1,0 +1,117 @@
+{
+ "id": "ac32",
+ "titulo": "Apolo 13: salvaron a 3 astronautas con cinta, plástico y una media",
+ "estilo": "fotos",
+ "fondo": "foto",
+ "musica": "pulso_tranquilo",
+ "nota_cifras": "Apolo 13, abril 1970: explosión de tanque de oxígeno (13-abr). Tripulación Lovell, Swigert, Haise se refugió en el módulo lunar. CO2 subía; filtros de hidróxido de litio del módulo de mando eran cuadrados y los del LM redondos. Ingenieros en Houston improvisaron un adaptador con bolsas plásticas, cartón (tapas de manual), cinta y una media; regresaron el 17-abr-1970. Frase real: 'Houston, we've had a problem'.",
+ "frases": [
+  {
+   "voz": "Tres astronautas se estaban asfixiando. Los salvaron con cinta, plástico y una media.",
+   "v": {
+    "t": "gancho",
+    "big": "1970",
+    "unidad": "APOLO 13",
+    "sub": ""
+   },
+   "foto": {
+    "buscar": "rocket launch old"
+   }
+  },
+  {
+   "voz": "Abril de 1970. Rumbo a la Luna, explotó un tanque de oxígeno.",
+   "v": {
+    "t": "fecha",
+    "anio": 1970,
+    "desde": 1960,
+    "label": "Rumbo a la Luna"
+   },
+   "foto": {
+    "buscar": "moon space dark"
+   }
+  },
+  {
+   "voz": "«Houston, hemos tenido un problema», dijeron desde la nave.",
+   "v": {
+    "t": "documento",
+    "txt": "«Houston, hemos tenido un problema»"
+   },
+   "foto": {
+    "buscar": "mission control room"
+   }
+  },
+  {
+   "voz": "Se refugiaron en el módulo lunar, hecho para dos personas. Eran tres.",
+   "v": {
+    "t": "texto",
+    "txt": "Hecho para 2.<br><b>Eran 3.</b>"
+   },
+   "foto": {
+    "buscar": "lunar module"
+   }
+  },
+  {
+   "voz": "El aire se llenaba de dióxido de carbono. Los filtros de repuesto eran cuadrados, y el hueco era redondo.",
+   "v": {
+    "t": "texto",
+    "txt": "Filtro cuadrado,<br><span style='color:#f2b544'>hueco redondo.</span>"
+   },
+   "foto": {
+    "buscar": "square peg round hole"
+   }
+  },
+  {
+   "voz": "En Houston, los ingenieros juntaron solo lo que había en la nave y armaron un adaptador.",
+   "v": {
+    "t": "texto",
+    "txt": "Solo lo que<br><b>había a bordo</b>"
+   },
+   "foto": {
+    "buscar": "engineers working table"
+   }
+  },
+  {
+   "voz": "Bolsas de plástico, cartón de un manual, cinta gris y una media.",
+   "v": {
+    "t": "texto",
+    "txt": "Plástico, cartón,<br>cinta y <b>una media</b>"
+   },
+   "foto": {
+    "buscar": "duct tape roll"
+   }
+  },
+  {
+   "voz": "Los astronautas lo armaron siguiendo instrucciones por radio. Y funcionó.",
+   "v": {
+    "t": "texto",
+    "txt": "<span style='color:#f2b544'>Funcionó.</span>"
+   },
+   "foto": {
+    "buscar": "astronaut radio"
+   }
+  },
+  {
+   "voz": "El 17 de abril cayeron sanos en el océano Pacífico.",
+   "v": {
+    "t": "texto",
+    "txt": "<b>17 de abril</b><br>a salvo"
+   },
+   "foto": {
+    "buscar": "space capsule ocean splashdown"
+   }
+  },
+  {
+   "voz": "¿Tú habrías mantenido la calma? Sígueme para más historias reales.",
+   "v": {
+    "t": "cierre",
+    "pregunta": "¿Mantendrías la calma?"
+   },
+   "foto": {
+    "buscar": "earth from space"
+   }
+  }
+ ],
+ "canal": "ayercontado",
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "+4%"
+}

@@ -1,0 +1,126 @@
+{
+ "id": "pl44",
+ "titulo": "El celular de 2,4 millones que terminó costando 3 millones",
+ "estilo": "fotos",
+ "fondo": "foto",
+ "musica": "pulso_misterio",
+ "nota_cifras": "Precio 2.400.000, 24 cuotas, 2% mensual (ejemplo, cercano a tasas de tarjeta). Cuota = P*i/(1-(1+i)^-24) = 126.891; total 3.045.375; intereses 645.375.",
+ "frases": [
+  {
+   "voz": "Compró un celular de 2 millones 400 mil. Y terminó pagando más de 3 millones.",
+   "v": {
+    "t": "gancho",
+    "big": "$3M",
+    "unidad": "POR UN CELULAR",
+    "sub": "que valía 2,4"
+   },
+   "foto": {
+    "buscar": "new smartphone box"
+   }
+  },
+  {
+   "voz": "Valeria lo vio en promoción y lo pasó a la tarjeta, a 24 cuotas.",
+   "v": {
+    "t": "texto",
+    "txt": "<b>24 cuotas</b>"
+   },
+   "foto": {
+    "buscar": "credit card payment store"
+   }
+  },
+  {
+   "voz": "La cuota le pareció cómoda: unos 127 mil pesos al mes.",
+   "v": {
+    "t": "texto",
+    "txt": "Cuota: <b>$127.000</b>"
+   },
+   "foto": {
+    "buscar": "woman smiling phone"
+   }
+  },
+  {
+   "voz": "Pero la tarjeta cobraba cerca del 2 por ciento mensual.",
+   "v": {
+    "t": "texto",
+    "txt": "Interés: <b>2 % al mes</b>"
+   },
+   "foto": {
+    "buscar": "bank interest paper"
+   }
+  },
+  {
+   "voz": "Al final pagó 3 millones 45 mil. Más de 640 mil fueron solo intereses.",
+   "v": {
+    "t": "barras",
+    "titulo": "Lo que pagó",
+    "unidad": "millones",
+    "items": [
+     [
+      "Precio",
+      2.4,
+      "verde"
+     ],
+     [
+      "Total",
+      3.05,
+      "rojo"
+     ]
+    ],
+    "ganador": 0
+   },
+   "foto": {
+    "buscar": "bills money table"
+   }
+  },
+  {
+   "voz": "Y a los dos años, cuando terminó de pagarlo, el celular ya estaba viejo.",
+   "v": {
+    "t": "texto",
+    "txt": "Terminó de pagar<br><span style='color:#f2b544'>un celular viejo.</span>"
+   },
+   "foto": {
+    "buscar": "old cracked phone"
+   }
+  },
+  {
+   "voz": "Si lo vas a comprar, pásalo a una o dos cuotas, que casi no generan interés.",
+   "v": {
+    "t": "texto",
+    "txt": "<b>1 o 2</b> cuotas"
+   },
+   "foto": {
+    "buscar": "calculator hand"
+   }
+  },
+  {
+   "voz": "O ahorra primero, y cómpralo de contado.",
+   "v": {
+    "t": "texto",
+    "txt": "Ahorra primero,<br><span style='color:#f2b544'>compra después.</span>"
+   },
+   "foto": {
+    "buscar": "piggy bank"
+   }
+  },
+  {
+   "voz": "La cuota cómoda casi siempre es la más cara.",
+   "v": {
+    "t": "texto",
+    "txt": "La cuota cómoda<br><b>es la más cara.</b>"
+   },
+   "foto": {
+    "buscar": "receipt close up"
+   }
+  },
+  {
+   "voz": "¿A cuántas cuotas compraste tu celular? Te leo.",
+   "v": {
+    "t": "cierre",
+    "pregunta": "¿A cuántas cuotas?"
+   },
+   "foto": {
+    "buscar": "hand holding phone"
+   }
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "ac34",
+ "titulo": "El día que Australia le declaró la guerra a los emúes… y perdió",
+ "estilo": "fotos",
+ "fondo": "foto",
+ "musica": "pulso_tranquilo",
+ "nota_cifras": "Emu War, nov-dic 1932, Australia Occidental (Campion). Unos 20.000 emúes dañaban cultivos de trigo de veteranos. Mayor G.P.W. Meredith, 2 ametralladoras Lewis. Informe: 986 aves con 9.860 balas (cifras del propio Meredith, discutidas). La operación se retiró; prensa la ridiculizó. Fuentes: Wikipedia 'Emu War', National Archives of Australia.",
+ "frases": [
+  {
+   "voz": "En 1932, Australia le declaró la guerra a unas aves. Y las aves ganaron.",
+   "v": {
+    "t": "gancho",
+    "big": "1932",
+    "unidad": "LA GUERRA DE LOS EMÚES",
+    "sub": ""
+   },
+   "foto": {
+    "buscar": "emu bird australia"
+   }
+  },
+  {
+   "voz": "Australia Occidental. Unos 20 mil emúes se estaban comiendo los cultivos de trigo.",
+   "v": {
+    "t": "contador",
+    "valor": 20000,
+    "pre": "",
+    "suf": "",
+    "label": "emúes"
+   },
+   "foto": {
+    "buscar": "wheat field australia"
+   }
+  },
+  {
+   "voz": "Los granjeros eran exsoldados de la Primera Guerra. Pidieron ayuda al ejército.",
+   "v": {
+    "t": "texto",
+    "txt": "Pidieron<br><b>ayuda al ejército</b>"
+   },
+   "foto": {
+    "buscar": "old farmer field"
+   }
+  },
+  {
+   "voz": "Llegó el mayor Meredith, con soldados y dos ametralladoras.",
+   "v": {
+    "t": "persona",
+    "quien": "d",
+    "nombre": "Mayor Meredith",
+    "dato": "al mando"
+   },
+   "foto": {
+    "buscar": "vintage machine gun"
+   }
+  },
+  {
+   "voz": "Pero los emúes corrían a 50 kilómetros por hora y se dispersaban en grupos pequeños.",
+   "v": {
+    "t": "texto",
+    "txt": "<b>50 km/h</b><br>y en desorden"
+   },
+   "foto": {
+    "buscar": "emus running"
+   }
+  },
+  {
+   "voz": "Una ametralladora se trabó. Las aves se escondían en el monte.",
+   "v": {
+    "t": "texto",
+    "txt": "Se trabó<br><span style='color:#f2b544'>la ametralladora.</span>"
+   },
+   "foto": {
+    "buscar": "australian bush"
+   }
+  },
+  {
+   "voz": "Según su propio informe, usaron casi 10 mil balas para menos de mil emúes.",
+   "v": {
+    "t": "texto",
+    "txt": "<b>9.860</b> balas"
+   },
+   "foto": {
+    "buscar": "bullet cartridges"
+   }
+  },
+  {
+   "voz": "La prensa se burló, y el ejército se retiró.",
+   "v": {
+    "t": "documento",
+    "txt": "«Retirada»"
+   },
+   "foto": {
+    "buscar": "old newspaper"
+   }
+  },
+  {
+   "voz": "Al final, los granjeros terminaron usando cercas. Los emúes siguen ahí.",
+   "v": {
+    "t": "texto",
+    "txt": "Los emúes<br><span style='color:#f2b544'>siguen ahí.</span>"
+   },
+   "foto": {
+    "buscar": "emu close up"
+   }
+  },
+  {
+   "voz": "¿Quién crees que ganó? Sígueme para más historias reales.",
+   "v": {
+    "t": "cierre",
+    "pregunta": "¿Quién ganó?"
+   },
+   "foto": {
+    "buscar": "australia outback sunset"
+   }
+  }
+ ],
+ "canal": "ayercontado",
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "+4%"
+}

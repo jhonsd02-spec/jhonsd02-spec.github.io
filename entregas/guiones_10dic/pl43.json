@@ -1,0 +1,129 @@
+{
+ "id": "pl43",
+ "titulo": "Domicilios 3 veces por semana: 18 millones en 5 años",
+ "estilo": "fotos",
+ "fondo": "foto",
+ "musica": "pulso_misterio",
+ "nota_cifras": "3 domicilios/sem x 52 / 12 = 13 al mes. Domicilio 30.000 vs cocinar 12.000 -> 18.000 x 13 = 234.000/mes; 2.808.000/año. 234.000/mes al 10% EA x 60 meses = 17.915.328.",
+ "frases": [
+  {
+   "voz": "Pedir domicilio 3 veces por semana te puede costar 18 millones en 5 años.",
+   "v": {
+    "t": "gancho",
+    "big": "$18M",
+    "unidad": "EN DOMICILIOS",
+    "sub": "en solo 5 años"
+   },
+   "foto": {
+    "buscar": "food delivery motorcycle"
+   }
+  },
+  {
+   "voz": "Mateo llega cansado del trabajo y pide comida. Unos 30 mil pesos con envío.",
+   "v": {
+    "t": "texto",
+    "txt": "Domicilio: <b>$30.000</b>"
+   },
+   "foto": {
+    "buscar": "tired man couch night"
+   }
+  },
+  {
+   "voz": "Si cocinara algo sencillo en la casa, le saldría en unos 12 mil.",
+   "v": {
+    "t": "texto",
+    "txt": "En casa: <b>$12.000</b>"
+   },
+   "foto": {
+    "buscar": "cooking home kitchen pan"
+   }
+  },
+  {
+   "voz": "Son 18 mil de diferencia, unas 13 veces al mes.",
+   "v": {
+    "t": "texto",
+    "txt": "<b>$18.000</b> × 13 veces"
+   },
+   "foto": {
+    "buscar": "calendar month"
+   }
+  },
+  {
+   "voz": "Eso es 234 mil pesos al mes. Casi 3 millones al año.",
+   "v": {
+    "t": "contador",
+    "valor": 2808000,
+    "pre": "$",
+    "suf": "",
+    "label": "al año"
+   },
+   "foto": {
+    "buscar": "receipts pile"
+   }
+  },
+  {
+   "voz": "Ahorrados al 10 por ciento, en 5 años serían casi 18 millones.",
+   "v": {
+    "t": "barras",
+    "titulo": "En 5 años",
+    "unidad": "millones",
+    "items": [
+     [
+      "Gastado",
+      14.0,
+      "rojo"
+     ],
+     [
+      "Ahorrado",
+      17.9,
+      "verde"
+     ]
+    ],
+    "ganador": 1
+   },
+   "foto": {
+    "buscar": "savings growth"
+   }
+  },
+  {
+   "voz": "No digo que nunca pidas. Digo que no sea por costumbre.",
+   "v": {
+    "t": "texto",
+    "txt": "No por <span style='color:#f2b544'>costumbre.</span>"
+   },
+   "foto": {
+    "buscar": "family cooking together"
+   }
+  },
+  {
+   "voz": "Truco: cocina doble el domingo y guarda para dos días.",
+   "v": {
+    "t": "texto",
+    "txt": "Cocina <b>doble</b> el domingo"
+   },
+   "foto": {
+    "buscar": "meal prep containers"
+   }
+  },
+  {
+   "voz": "Tu yo del futuro te lo va a agradecer.",
+   "v": {
+    "t": "texto",
+    "txt": "Tu yo del futuro<br><span style='color:#f2b544'>te lo agradece.</span>"
+   },
+   "foto": {
+    "buscar": "sunrise window"
+   }
+  },
+  {
+   "voz": "¿Cuántos domicilios pides a la semana? Dime la verdad.",
+   "v": {
+    "t": "cierre",
+    "pregunta": "¿Cuántos pides?"
+   },
+   "foto": {
+    "buscar": "delivery bag door"
+   }
+  }
+ ]
+}

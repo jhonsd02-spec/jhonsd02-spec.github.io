@@ -1,0 +1,129 @@
+{
+ "id": "pl41",
+ "titulo": "Si guardas la mitad de la prima cada diciembre: casi 8 millones",
+ "estilo": "fotos",
+ "fondo": "foto",
+ "musica": "pulso_misterio",
+ "nota_cifras": "Prima = medio salario (Ley 50/1990, pago a más tardar 20-dic). Salario 2.000.000 -> prima dic 1.000.000; guarda 500.000/año. Anualidad 500.000 x ((1,10^10-1)/0,10) = 7.968.712 al 10% EA.",
+ "frases": [
+  {
+   "voz": "La prima de diciembre puede convertirse en casi 8 millones. Sin que dejes de disfrutarla.",
+   "v": {
+    "t": "gancho",
+    "big": "$8M",
+    "unidad": "CON TU PRIMA",
+    "sub": "sin dejar de gozarla"
+   },
+   "foto": {
+    "buscar": "christmas lights money envelope"
+   }
+  },
+  {
+   "voz": "Pipe gana 2 millones. En diciembre le llega un millón de prima.",
+   "v": {
+    "t": "texto",
+    "txt": "Prima: <b>$1.000.000</b>"
+   },
+   "foto": {
+    "buscar": "man receiving paycheck office"
+   }
+  },
+  {
+   "voz": "Su amiga Ana gana lo mismo, y cada diciembre se la gasta toda: regalos, ropa y paseo.",
+   "v": {
+    "t": "texto",
+    "txt": "Ana: <b>se la gasta toda</b>"
+   },
+   "foto": {
+    "buscar": "shopping bags christmas mall"
+   }
+  },
+  {
+   "voz": "Pipe hace algo distinto: disfruta la mitad y guarda la otra mitad.",
+   "v": {
+    "t": "texto",
+    "txt": "Pipe: <b>mitad y mitad</b>"
+   },
+   "foto": {
+    "buscar": "piggy bank coins table"
+   }
+  },
+  {
+   "voz": "Son 500 mil pesos cada diciembre. Nada más.",
+   "v": {
+    "t": "contador",
+    "valor": 500000,
+    "pre": "$",
+    "suf": "",
+    "label": "cada diciembre"
+   },
+   "foto": {
+    "buscar": "calendar december"
+   }
+  },
+  {
+   "voz": "Al 10 por ciento al año, en 10 diciembres eso se vuelve casi 8 millones.",
+   "v": {
+    "t": "barras",
+    "titulo": "En 10 años",
+    "unidad": "millones",
+    "items": [
+     [
+      "Ana",
+      0,
+      "rojo"
+     ],
+     [
+      "Pipe",
+      7.97,
+      "verde"
+     ]
+    ],
+    "ganador": 1
+   },
+   "foto": {
+    "buscar": "savings growth plant coins"
+   }
+  },
+  {
+   "voz": "Y Pipe también tuvo regalos, ropa y paseo. Solo que con la mitad.",
+   "v": {
+    "t": "texto",
+    "txt": "Gozó <span style='color:#f2b544'>y también ahorró.</span>"
+   },
+   "foto": {
+    "buscar": "family christmas dinner"
+   }
+  },
+  {
+   "voz": "El truco: apenas te llegue, pasa la mitad a otra cuenta. Antes de ir al centro comercial.",
+   "v": {
+    "t": "texto",
+    "txt": "Apenas llegue,<br><span style='color:#f2b544'>sepárala.</span>"
+   },
+   "foto": {
+    "buscar": "smartphone bank app"
+   }
+  },
+  {
+   "voz": "Lo que no ves, no te lo gastas.",
+   "v": {
+    "t": "texto",
+    "txt": "Lo que no ves,<br><b>no te lo gastas.</b>"
+   },
+   "foto": {
+    "buscar": "closed wallet"
+   }
+  },
+  {
+   "voz": "¿Tú qué haces con la prima? Cuéntame en los comentarios.",
+   "v": {
+    "t": "cierre",
+    "pregunta": "¿Qué haces con tu prima?"
+   },
+   "foto": {
+    "buscar": "christmas tree lights night"
+   }
+  }
+ ]
+}

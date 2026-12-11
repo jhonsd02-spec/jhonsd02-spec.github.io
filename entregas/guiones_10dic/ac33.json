@@ -1,0 +1,120 @@
+{
+ "id": "ac33",
+ "titulo": "La ola de melaza que arrasó un barrio de Boston",
+ "estilo": "fotos",
+ "fondo": "foto",
+ "musica": "pulso_tranquilo",
+ "nota_cifras": "15-ene-1919, North End, Boston. Tanque de Purity Distilling con ~8,7 millones de litros (2,3 millones de galones) de melaza se rompió. Ola de hasta ~7,5 m a unos 50 km/h. 21 muertos, ~150 heridos. Juicio: la empresa culpable (tanque mal construido, no probado). Fuentes: Wikipedia 'Great Molasses Flood', Boston Public Library.",
+ "frases": [
+  {
+   "voz": "En 1919, una ola de melaza arrasó un barrio entero. Y mató a 21 personas.",
+   "v": {
+    "t": "gancho",
+    "big": "1919",
+    "unidad": "LA OLA DE MELAZA",
+    "sub": ""
+   },
+   "foto": {
+    "buscar": "boston old street 1919"
+   }
+  },
+  {
+   "voz": "Boston, 15 de enero. Un día extrañamente tibio para invierno.",
+   "v": {
+    "t": "fecha",
+    "anio": 1919,
+    "desde": 1900,
+    "label": "Boston, EE.UU."
+   },
+   "foto": {
+    "buscar": "old harbor city"
+   }
+  },
+  {
+   "voz": "En el puerto había un tanque gigante con más de 8 millones de litros de melaza.",
+   "v": {
+    "t": "contador",
+    "valor": 8700000,
+    "pre": "",
+    "suf": " L",
+    "label": "de melaza"
+   },
+   "foto": {
+    "buscar": "large storage tank industrial"
+   }
+  },
+  {
+   "voz": "Al mediodía se oyó un ruido como de ametralladora. Eran los remaches saltando.",
+   "v": {
+    "t": "texto",
+    "txt": "Los remaches<br><span style='color:#f2b544'>saltaron.</span>"
+   },
+   "foto": {
+    "buscar": "rivets steel close"
+   }
+  },
+  {
+   "voz": "El tanque se abrió, y salió una ola de casi 8 metros de alto, a unos 50 kilómetros por hora.",
+   "v": {
+    "t": "texto",
+    "txt": "Ola de <b>8 metros</b>"
+   },
+   "foto": {
+    "buscar": "dark wave"
+   }
+  },
+  {
+   "voz": "Arrastró casas, carretas y caballos. La gente quedó pegada, sin poder moverse.",
+   "v": {
+    "t": "texto",
+    "txt": "Pegados,<br><b>sin poder moverse</b>"
+   },
+   "foto": {
+    "buscar": "destroyed street rubble old"
+   }
+  },
+  {
+   "voz": "Murieron 21 personas y unas 150 quedaron heridas.",
+   "v": {
+    "t": "texto",
+    "txt": "<b>21</b> muertos"
+   },
+   "foto": {
+    "buscar": "memorial flowers"
+   }
+  },
+  {
+   "voz": "Un juicio demostró que el tanque estaba mal hecho y nunca lo habían probado bien.",
+   "v": {
+    "t": "documento",
+    "txt": "«Nunca lo probaron»"
+   },
+   "foto": {
+    "buscar": "old courtroom"
+   }
+  },
+  {
+   "voz": "Dicen los vecinos que, en días de calor, el barrio olió a melaza por décadas.",
+   "v": {
+    "t": "texto",
+    "txt": "Olió a melaza<br><span style='color:#f2b544'>por décadas.</span>"
+   },
+   "foto": {
+    "buscar": "boston north end street"
+   }
+  },
+  {
+   "voz": "¿Lo sabías? Sígueme para más historias reales.",
+   "v": {
+    "t": "cierre",
+    "pregunta": "¿Lo sabías?"
+   },
+   "foto": {
+    "buscar": "molasses dark syrup"
+   }
+  }
+ ],
+ "canal": "ayercontado",
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "+4%"
+}
