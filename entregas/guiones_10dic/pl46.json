@@ -1,0 +1,115 @@
+{
+ "id": "pl46",
+ "titulo": "Fondo de emergencia: cuánto necesitas de verdad",
+ "estilo": "fotos",
+ "fondo": "foto",
+ "musica": "pulso_misterio",
+ "nota_cifras": "Ejemplo: gastos fijos 1.800.000/mes x 3 meses = 5.400.000. Ahorrando 450.000/mes se completa en 12 meses (sin intereses). Recomendación usual: 3 a 6 meses de gastos.",
+ "frases": [
+  {
+   "voz": "Si mañana te quedas sin trabajo, ¿cuántos meses aguantas?",
+   "v": {
+    "t": "gancho",
+    "big": "3 MESES",
+    "unidad": "DE RESPALDO",
+    "sub": "lo mínimo"
+   },
+   "foto": {
+    "buscar": "empty office desk box"
+   }
+  },
+  {
+   "voz": "La mayoría responde: ni uno. Y ahí empieza la deuda.",
+   "v": {
+    "t": "texto",
+    "txt": "Ni un mes.<br><span style='color:#f2b544'>Ahí empieza la deuda.</span>"
+   },
+   "foto": {
+    "buscar": "worried woman bills"
+   }
+  },
+  {
+   "voz": "El fondo de emergencia es plata guardada solo para imprevistos.",
+   "v": {
+    "t": "texto",
+    "txt": "Solo para <b>imprevistos</b>"
+   },
+   "foto": {
+    "buscar": "first aid kit"
+   }
+  },
+  {
+   "voz": "Pipe gasta 1 millón 800 mil al mes: arriendo, comida, servicios y transporte.",
+   "v": {
+    "t": "texto",
+    "txt": "Gastos: <b>$1.800.000</b>"
+   },
+   "foto": {
+    "buscar": "rent bills table"
+   }
+  },
+  {
+   "voz": "Su meta: 3 meses de gastos. O sea, 5 millones 400 mil.",
+   "v": {
+    "t": "contador",
+    "valor": 5400000,
+    "pre": "$",
+    "suf": "",
+    "label": "su meta"
+   },
+   "foto": {
+    "buscar": "target goal"
+   }
+  },
+  {
+   "voz": "Guardando 450 mil al mes, lo completa en un año.",
+   "v": {
+    "t": "texto",
+    "txt": "<b>$450.000</b> × 12 meses"
+   },
+   "foto": {
+    "buscar": "calendar year"
+   }
+  },
+  {
+   "voz": "Va en una cuenta aparte, que no sea la de la tarjeta débito.",
+   "v": {
+    "t": "texto",
+    "txt": "Cuenta <span style='color:#f2b544'>aparte.</span>"
+   },
+   "foto": {
+    "buscar": "bank building"
+   }
+  },
+  {
+   "voz": "Una nevera dañada o una incapacidad ya no lo obligan a endeudarse.",
+   "v": {
+    "t": "texto",
+    "txt": "Imprevisto,<br><b>sin deuda.</b>"
+   },
+   "foto": {
+    "buscar": "broken fridge kitchen"
+   }
+  },
+  {
+   "voz": "No es para viajes ni para el celular nuevo. Es tu tranquilidad.",
+   "v": {
+    "t": "tortuga",
+    "texto": "Es tu tranquilidad."
+   },
+   "foto": {
+    "buscar": "calm man sunset"
+   }
+  },
+  {
+   "voz": "¿Cuántos meses aguantarías tú? Sé sincero.",
+   "v": {
+    "t": "cierre",
+    "pregunta": "¿Cuántos meses aguantas?"
+   },
+   "foto": {
+    "buscar": "man thinking window"
+   }
+  }
+ ]
+}

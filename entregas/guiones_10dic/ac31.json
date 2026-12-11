@@ -1,0 +1,119 @@
+{
+ "id": "ac31",
+ "titulo": "Una barra de hierro le atravesó la cabeza… y siguió hablando",
+ "estilo": "fotos",
+ "fondo": "foto",
+ "musica": "pulso_tranquilo",
+ "nota_cifras": "13-sep-1848, Cavendish, Vermont (EE.UU.). Phineas Gage, 25 años, capataz ferroviario. Barra de 1,09 m y ~6 kg entró bajo el pómulo izquierdo y salió por la coronilla. Médico John Harlow. Sobrevivió; cambios de personalidad ('ya no era Gage'). Murió en 1860 (12 años después). Cráneo y barra en el Warren Anatomical Museum, Harvard.",
+ "frases": [
+  {
+   "voz": "Una barra de hierro le atravesó la cabeza. Y a los pocos minutos, estaba hablando.",
+   "v": {
+    "t": "gancho",
+    "big": "1848",
+    "unidad": "LA BARRA EN LA CABEZA",
+    "sub": ""
+   },
+   "foto": {
+    "buscar": "old railroad construction"
+   }
+  },
+  {
+   "voz": "Vermont, Estados Unidos. Phineas Gage tenía 25 años y abría paso para el ferrocarril con explosivos.",
+   "v": {
+    "t": "fecha",
+    "anio": 1848,
+    "desde": 1830,
+    "label": "Vermont, EE.UU."
+   },
+   "foto": {
+    "buscar": "railroad tracks forest"
+   }
+  },
+  {
+   "voz": "Estaba apretando la pólvora en una roca con una barra de hierro. Saltó una chispa.",
+   "v": {
+    "t": "texto",
+    "txt": "Saltó<br><span style='color:#f2b544'>una chispa.</span>"
+   },
+   "foto": {
+    "buscar": "explosion rock quarry"
+   }
+  },
+  {
+   "voz": "La barra, de más de un metro y unos 6 kilos, le entró por la mejilla y le salió por la coronilla.",
+   "v": {
+    "t": "texto",
+    "txt": "<b>1 metro</b><br>de hierro"
+   },
+   "foto": {
+    "buscar": "iron rod old"
+   }
+  },
+  {
+   "voz": "Cayó al suelo. Y a los pocos minutos se levantó y habló.",
+   "v": {
+    "t": "texto",
+    "txt": "Se levantó<br><b>y habló.</b>"
+   },
+   "foto": {
+    "buscar": "old wagon road"
+   }
+  },
+  {
+   "voz": "El médico John Harlow lo curó. Gage sobrevivió.",
+   "v": {
+    "t": "persona",
+    "quien": "d",
+    "nombre": "John Harlow",
+    "dato": "su médico"
+   },
+   "foto": {
+    "buscar": "antique medical instruments"
+   }
+  },
+  {
+   "voz": "Pero sus amigos decían que ya no era Gage. Se volvió impulsivo y grosero.",
+   "v": {
+    "t": "documento",
+    "txt": "«Ya no es Gage»"
+   },
+   "foto": {
+    "buscar": "old letter handwriting"
+   }
+  },
+  {
+   "voz": "Su caso enseñó que la parte de adelante del cerebro tiene que ver con la personalidad.",
+   "v": {
+    "t": "texto",
+    "txt": "El cerebro<br><span style='color:#f2b544'>y la personalidad.</span>"
+   },
+   "foto": {
+    "buscar": "brain model anatomy"
+   }
+  },
+  {
+   "voz": "Vivió 12 años más. Su cráneo y la barra están hoy en un museo de Harvard.",
+   "v": {
+    "t": "texto",
+    "txt": "Museo de <b>Harvard</b>"
+   },
+   "foto": {
+    "buscar": "harvard university building"
+   }
+  },
+  {
+   "voz": "¿Habías oído de Phineas Gage? Sígueme para más historias reales.",
+   "v": {
+    "t": "cierre",
+    "pregunta": "¿Lo conocías?"
+   },
+   "foto": {
+    "buscar": "old portrait man"
+   }
+  }
+ ],
+ "canal": "ayercontado",
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "+4%"
+}

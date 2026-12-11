@@ -1,0 +1,129 @@
+{
+ "id": "pl42",
+ "titulo": "La cuota de manejo te cuesta casi 5 millones en 10 años",
+ "estilo": "fotos",
+ "fondo": "foto",
+ "musica": "pulso_misterio",
+ "nota_cifras": "Ejemplo: cuota de manejo 25.000/mes (varía por banco). 25.000x12=300.000/año. 25.000/mes al 10% EA (0,797% mensual) x 120 meses = 4.996.596.",
+ "frases": [
+  {
+   "voz": "Hay un cobro que te quita casi 5 millones en 10 años. Y llega todos los meses.",
+   "v": {
+    "t": "gancho",
+    "big": "$5M",
+    "unidad": "EN 10 AÑOS",
+    "sub": "por un cobro pequeño"
+   },
+   "foto": {
+    "buscar": "bank statement paper"
+   }
+  },
+  {
+   "voz": "Se llama cuota de manejo. Es lo que te cobran por tener la tarjeta o la cuenta.",
+   "v": {
+    "t": "texto",
+    "txt": "Cuota de <b>manejo</b>"
+   },
+   "foto": {
+    "buscar": "credit card hand"
+   }
+  },
+  {
+   "voz": "Valeria paga 25 mil pesos al mes. Ni lo nota, porque sale solo.",
+   "v": {
+    "t": "texto",
+    "txt": "<b>$25.000</b> al mes"
+   },
+   "foto": {
+    "buscar": "woman looking at phone"
+   }
+  },
+  {
+   "voz": "Son 300 mil pesos al año.",
+   "v": {
+    "t": "contador",
+    "valor": 300000,
+    "pre": "$",
+    "suf": "",
+    "label": "al año"
+   },
+   "foto": {
+    "buscar": "coins stack"
+   }
+  },
+  {
+   "voz": "Si esa plata la hubiera ahorrado al 10 por ciento, en 10 años tendría casi 5 millones.",
+   "v": {
+    "t": "barras",
+    "titulo": "En 10 años",
+    "unidad": "millones",
+    "items": [
+     [
+      "Pagado",
+      3.0,
+      "rojo"
+     ],
+     [
+      "Ahorrado",
+      5.0,
+      "verde"
+     ]
+    ],
+    "ganador": 1
+   },
+   "foto": {
+    "buscar": "savings jar money"
+   }
+  },
+  {
+   "voz": "Hoy muchos bancos y billeteras digitales tienen cuentas sin cuota de manejo.",
+   "v": {
+    "t": "texto",
+    "txt": "Hay cuentas <span style='color:#f2b544'>sin cuota.</span>"
+   },
+   "foto": {
+    "buscar": "smartphone banking app"
+   }
+  },
+  {
+   "voz": "Llama a tu banco y pregunta. A veces te la quitan solo por pedirlo.",
+   "v": {
+    "t": "texto",
+    "txt": "Pregunta.<br><b>A veces la quitan.</b>"
+   },
+   "foto": {
+    "buscar": "phone call office"
+   }
+  },
+  {
+   "voz": "Y si tienes tarjetas que no usas, cancélalas.",
+   "v": {
+    "t": "texto",
+    "txt": "Tarjeta que no usas,<br><b>cancélala.</b>"
+   },
+   "foto": {
+    "buscar": "scissors credit card"
+   }
+  },
+  {
+   "voz": "Lo pequeño que se repite, termina siendo grande.",
+   "v": {
+    "t": "tortuga",
+    "texto": "Lo pequeño también suma."
+   },
+   "foto": {
+    "buscar": "water drops"
+   }
+  },
+  {
+   "voz": "¿Cuánto te cobran a ti? Revisa tu extracto hoy.",
+   "v": {
+    "t": "cierre",
+    "pregunta": "¿Cuánto te cobran?"
+   },
+   "foto": {
+    "buscar": "reading bank statement"
+   }
+  }
+ ]
+}

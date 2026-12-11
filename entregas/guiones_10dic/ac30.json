@@ -1,0 +1,120 @@
+{
+ "id": "ac30",
+ "titulo": "El Titanic tenía binoculares… pero la llave se fue con otro hombre",
+ "estilo": "fotos",
+ "fondo": "foto",
+ "musica": "pulso_tranquilo",
+ "nota_cifras": "David Blair, segundo oficial, fue reasignado días antes del zarpe (abril 1912) y se llevó por error la llave del armario de binoculares del puesto de vigía. El vigía Fred Fleet declaró en la investigación que con binoculares lo habrían visto antes. La llave se subastó en 2007 por unas 90.000 libras. Hundimiento 14-15 abril 1912; más de 1.500 muertos.",
+ "frases": [
+  {
+   "voz": "El Titanic tenía binoculares para los vigías. Pero nadie pudo usarlos, por una llave.",
+   "v": {
+    "t": "gancho",
+    "big": "1 LLAVE",
+    "unidad": "Y EL TITANIC",
+    "sub": ""
+   },
+   "foto": {
+    "buscar": "titanic ship old photo"
+   }
+  },
+  {
+   "voz": "Abril de 1912. A última hora cambiaron a un oficial, David Blair.",
+   "v": {
+    "t": "fecha",
+    "anio": 1912,
+    "desde": 1900,
+    "label": "Southampton, Inglaterra"
+   },
+   "foto": {
+    "buscar": "southampton port old"
+   }
+  },
+  {
+   "voz": "Blair se bajó del barco. Y en el bolsillo se llevó, sin darse cuenta, la llave del armario de los binoculares.",
+   "v": {
+    "t": "texto",
+    "txt": "Se llevó<br><span style='color:#f2b544'>la llave.</span>"
+   },
+   "foto": {
+    "buscar": "old brass key"
+   }
+  },
+  {
+   "voz": "Los vigías tuvieron que mirar el mar de noche, a simple vista.",
+   "v": {
+    "t": "texto",
+    "txt": "A <b>simple vista</b>"
+   },
+   "foto": {
+    "buscar": "ocean night dark"
+   }
+  },
+  {
+   "voz": "El 14 de abril, a las 11 y 40 de la noche, el vigía Fred Fleet vio el iceberg. Ya era tarde.",
+   "v": {
+    "t": "texto",
+    "txt": "11:40 p. m.<br><b>El iceberg.</b>"
+   },
+   "foto": {
+    "buscar": "iceberg night"
+   }
+  },
+  {
+   "voz": "Murieron más de mil quinientas personas.",
+   "v": {
+    "t": "contador",
+    "valor": 1500,
+    "pre": "+",
+    "suf": "",
+    "label": "personas murieron"
+   },
+   "foto": {
+    "buscar": "titanic memorial"
+   }
+  },
+  {
+   "voz": "En la investigación, Fleet dijo que con binoculares lo habrían visto a tiempo para esquivarlo.",
+   "v": {
+    "t": "documento",
+    "txt": "«Lo habríamos visto antes»"
+   },
+   "foto": {
+    "buscar": "old court hearing document"
+   }
+  },
+  {
+   "voz": "Nadie sabe si eso lo habría salvado. Pero la llave sobrevivió.",
+   "v": {
+    "t": "texto",
+    "txt": "La llave<br><span style='color:#f2b544'>sobrevivió.</span>"
+   },
+   "foto": {
+    "buscar": "antique key close"
+   }
+  },
+  {
+   "voz": "En 2007 la subastaron por unas 90 mil libras.",
+   "v": {
+    "t": "texto",
+    "txt": "Subastada en <b>2007</b>"
+   },
+   "foto": {
+    "buscar": "auction hammer"
+   }
+  },
+  {
+   "voz": "¿Crees que una llave cambió la historia? Sígueme para más historias reales.",
+   "v": {
+    "t": "cierre",
+    "pregunta": "¿Cambió la historia?"
+   },
+   "foto": {
+    "buscar": "ocean horizon"
+   }
+  }
+ ],
+ "canal": "ayercontado",
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "+4%"
+}

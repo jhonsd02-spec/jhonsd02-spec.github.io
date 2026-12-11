@@ -1,0 +1,115 @@
+{
+ "id": "pl45",
+ "titulo": "El préstamo gota a gota: 20 % al mes es casi 800 % al año",
+ "estilo": "fotos",
+ "fondo": "foto",
+ "musica": "pulso_misterio",
+ "nota_cifras": "Ejemplo: presta 500.000, devuelve 600.000 en 30 días = 20% mensual. (1,2^12)-1 = 791,6% EA. Usura en Colombia: tope legal fijado por Superfinanciera (~1,5x interés bancario corriente); verificar tasa de usura vigente del mes.",
+ "frases": [
+  {
+   "voz": "Un préstamo del 20 por ciento al mes es casi 800 por ciento al año.",
+   "v": {
+    "t": "gancho",
+    "big": "800 %",
+    "unidad": "AL AÑO",
+    "sub": "así cobra el gota a gota"
+   },
+   "foto": {
+    "buscar": "cash money hand dark"
+   }
+  },
+  {
+   "voz": "Mateo necesitaba 500 mil para pagar el arriendo. El banco no le prestó.",
+   "v": {
+    "t": "texto",
+    "txt": "Necesitaba <b>$500.000</b>"
+   },
+   "foto": {
+    "buscar": "worried man rent"
+   }
+  },
+  {
+   "voz": "Un señor del barrio le ofreció la plata al instante. Sin papeles.",
+   "v": {
+    "t": "texto",
+    "txt": "Al instante.<br><b>Sin papeles.</b>"
+   },
+   "foto": {
+    "buscar": "motorcycle street neighborhood"
+   }
+  },
+  {
+   "voz": "A los 30 días tenía que devolver 600 mil. 100 mil de interés en un mes.",
+   "v": {
+    "t": "texto",
+    "txt": "Devuelve <b>$600.000</b>"
+   },
+   "foto": {
+    "buscar": "calendar 30 days"
+   }
+  },
+  {
+   "voz": "Parece poco, pero es el 20 por ciento mensual. En un año, eso es más del 790 por ciento.",
+   "v": {
+    "t": "contador",
+    "valor": 791,
+    "pre": "",
+    "suf": " %",
+    "label": "de interés al año"
+   },
+   "foto": {
+    "buscar": "red alarm"
+   }
+  },
+  {
+   "voz": "Y cuando no pudo pagar a tiempo, empezaron las llamadas y las amenazas.",
+   "v": {
+    "t": "texto",
+    "txt": "Llamadas.<br><span style='color:#f2b544'>Amenazas.</span>"
+   },
+   "foto": {
+    "buscar": "phone ringing dark"
+   }
+  },
+  {
+   "voz": "En Colombia cobrar por encima de la tasa de usura es delito.",
+   "v": {
+    "t": "texto",
+    "txt": "Usura <b>es delito</b>"
+   },
+   "foto": {
+    "buscar": "courthouse justice"
+   }
+  },
+  {
+   "voz": "Antes de eso, busca cooperativas, fondos de empleados o microcréditos formales.",
+   "v": {
+    "t": "texto",
+    "txt": "Busca <span style='color:#f2b544'>opciones formales.</span>"
+   },
+   "foto": {
+    "buscar": "office handshake"
+   }
+  },
+  {
+   "voz": "Y arma poco a poco un fondo para emergencias. Así no dependes de nadie.",
+   "v": {
+    "t": "tortuga",
+    "texto": "Despacio, pero libre."
+   },
+   "foto": {
+    "buscar": "savings jar"
+   }
+  },
+  {
+   "voz": "¿Conoces a alguien atrapado en un gota a gota? Comparte esto.",
+   "v": {
+    "t": "cierre",
+    "pregunta": "¿Conoces a alguien?"
+   },
+   "foto": {
+    "buscar": "two friends talking"
+   }
+  }
+ ]
+}
