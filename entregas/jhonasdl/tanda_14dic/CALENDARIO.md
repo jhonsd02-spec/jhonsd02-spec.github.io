@@ -1,4 +1,4 @@
-# Tanda semanal Jhonas.dl (armada 11-dic-2026)
+# Tanda semanal Jhonas.dl (armada 11-dic-2026, v2 con sus cambios; historias APROBADAS)
 
 Todo va junto: cada carrusel sale en Facebook (post multi-foto), Instagram (carrusel), y su reel como YouTube Short y TikTok (TikTok Studio PROGRAMADO, nunca borrador). Hora 7:00 p. m. Bogotá.
 
@@ -6,9 +6,9 @@ Todo va junto: cada carrusel sale en Facebook (post multi-foto), Instagram (carr
 |---|---|---|
 | lun 14 dic | estado 01, la ciudad duerme | c06 Nadie le pregunta al hombre fuerte |
 | mar 15 dic | estado 02, atardecer | |
-| mié 16 dic | estado 03, entrenamiento | c07 Desearle bien también es soltar |
+| mié 16 dic | estado 03, entrenamiento | c07 Soltar no es perder, es hacer espacio |
 | jue 17 dic | estado 04, gracias Dios | |
-| vie 18 dic | estado 05, mirando el mar | c05 Si este diciembre te duele su ausencia |
+| vie 18 dic | estado 05, mirando el mar | c05 Este diciembre, mira quién está en tu mesa |
 | sáb 19 dic | estado 06, lealtad (perro) | |
 | dom 20 dic | estado 07, lo que costó subir | |
 
