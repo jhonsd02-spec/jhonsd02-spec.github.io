@@ -1,0 +1,5 @@
+# Encargo #90 «Dios no te quitó nada, te podó» (para Remote Control en C:\IA)
+1. Con el conector de Drive, baja de la carpeta 1Bdbv4whB4ngY4bbcckktxbq-V7h7px-i los archivos 90_lo_que_dios_podo_01..08.jpg y 90_lo_que_dios_podo_short.mp4 a C:\IA\ENTREGABLE\carruseles\90_dios_te_podo\ (si el conector no deja bajar binarios, ábrelos en el navegador y descárgalos).
+2. Música: python scripts\piano_tanda.py soltar <salamander> piano.wav (scripts y muestras en ENTREGABLE\carruseles\tanda_85_89). Mezcla: ffmpeg -i short.mp4 -i piano.wav -map 0:v -map 1:a -c:v copy -af "atrim=0:<dur>,afade=t=in:d=0.8,afade=t=out:st=<dur-2.5>:d=2.5,loudnorm=I=-17:TP=-1.5" -shortest reel_9x16.mp4 (medir que quede ~-16 LUFS).
+3. Regla antichoque: revisar TikTok Studio, YouTube y tareas JhonasDL_*. Fecha propuesta: dom 20-dic 19:30 (libre).
+4. Con el sí de Jhonatan: FB nativo (programar_fb_nativo.py, 8 fotos + texto_fb), IG tarea de Windows --solo ig, YT Short --yt-hora 19:30 + comentario fijado, TikTok Studio programado 19:30 (texto_tiktok con Ctrl+V). Anotar en carruseles_publicados.json.
