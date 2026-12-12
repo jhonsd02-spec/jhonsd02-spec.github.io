@@ -1,0 +1,44 @@
+{
+ "marca": "JHONAS.DL",
+ "musica": "calla",
+ "laminas": [
+  {
+   "foto": "bread",
+   "pos": "top",
+   "t": "Mi papá nunca le regaló flores a mi mamá, <b>pero cuarenta años le guardó el último pedazo de pan</b>",
+   "foot": "Desliza →"
+  },
+  {
+   "foto": "hands_field",
+   "pos": "top",
+   "t": "Que te escuche <b>sin mirar el celular</b>"
+  },
+  {
+   "foto": "letter",
+   "pos": "top",
+   "t": "Que se acuerde <b>de lo que le contaste una vez</b>"
+  },
+  {
+   "foto": "laughing",
+   "pos": "top",
+   "t": "Que te pregunte <b>«¿llegaste bien?»</b>"
+  },
+  {
+   "foto": "bench_couple",
+   "pos": "top",
+   "t": "Que te elija <b>también en tus días feos</b>"
+  },
+  {
+   "foto": "dried_flowers",
+   "pos": "top",
+   "t": "Las flores se marchitan en una semana, <b>la atención dura toda una vida</b>"
+  },
+  {
+   "foto": "bench_couple",
+   "pos": "bottom",
+   "t": "Los mejores detalles <b>no se compran, se notan</b>",
+   "s": "Etiqueta a quien te los da",
+   "fx": 0.3
+  }
+ ]
+}

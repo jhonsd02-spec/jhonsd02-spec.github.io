@@ -1,0 +1,53 @@
+{
+ "marca": "JHONAS.DL",
+ "musica": "soltar",
+ "laminas": [
+  {
+   "foto": "cinema",
+   "pos": "top",
+   "t": "Esta película <b>no tiene repetición</b>",
+   "foot": "Desliza →"
+  },
+  {
+   "foto": "stars",
+   "pos": "top",
+   "t": "Si vas a soñar, <b>que el sueño te quede grande</b>"
+  },
+  {
+   "foto": "bench_couple",
+   "pos": "top",
+   "t": "Si vas a amar, <b>que no sea a medias</b>"
+  },
+  {
+   "foto": "hourglass",
+   "pos": "top",
+   "t": "Si vas a esperar el momento perfecto, <b>ya se te está yendo</b>"
+  },
+  {
+   "foto": "walking",
+   "pos": "top",
+   "t": "Si vas a pedir perdón, <b>que sea hoy</b>"
+  },
+  {
+   "foto": "laughing",
+   "pos": "top",
+   "t": "Si vas a reír, <b>que se te note</b>"
+  },
+  {
+   "foto": "road_night",
+   "pos": "top",
+   "t": "Si te vas a caer, <b>levántate con más fe</b>"
+  },
+  {
+   "foto": "sun_window",
+   "pos": "top",
+   "t": "Si vas a agradecer, <b>empieza por despertar</b>"
+  },
+  {
+   "foto": "cinema",
+   "pos": "bottom",
+   "t": "Vive hoy, <b>esta función es una sola</b>",
+   "s": "¿Cuál te toca hoy?"
+  }
+ ]
+}
