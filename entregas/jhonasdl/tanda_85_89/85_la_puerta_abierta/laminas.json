@@ -1,0 +1,48 @@
+{
+ "marca": "JHONAS.DL",
+ "musica": "calla",
+ "laminas": [
+  {
+   "foto": "door1",
+   "pos": "top",
+   "t": "Mi mamá decía que la tristeza <b>deja la puerta abierta</b>",
+   "foot": "Desliza →"
+  },
+  {
+   "foto": "door2",
+   "pos": "top",
+   "t": "Y por una puerta abierta <b>entra cualquiera</b>"
+  },
+  {
+   "foto": "fridge",
+   "pos": "top",
+   "t": "Lo que comes con hambre de cariño <b>no te llena</b>"
+  },
+  {
+   "foto": "night_window",
+   "pos": "top",
+   "t": "Lo que escuchas a medianoche <b>se te queda adentro</b>"
+  },
+  {
+   "foto": "table_dark",
+   "pos": "top",
+   "t": "La compañía que aceptas por miedo a estar solo <b>te deja más solo</b>"
+  },
+  {
+   "foto": "messy_bed",
+   "pos": "top",
+   "t": "Los mensajes que mandas tarde <b>casi siempre los lamentas temprano</b>"
+  },
+  {
+   "foto": "road_night",
+   "pos": "top",
+   "t": "Las decisiones grandes <b>no se toman en una noche triste</b>"
+  },
+  {
+   "foto": "warm_window",
+   "pos": "bottom",
+   "t": "Cerrar la puerta no es ser frío, <b>es cuidar lo que queda adentro</b>",
+   "s": "Guárdalo para cuando se te abra la puerta"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "marca": "JHONAS.DL",
+ "musica": "soltar",
+ "laminas": [
+  {
+   "foto": "old_hand_tools",
+   "pos": "top",
+   "t": "Mi abuelo fue cerrajero <b>cuarenta años</b>",
+   "foot": "Desliza →"
+  },
+  {
+   "foto": "key_wood",
+   "pos": "top",
+   "t": "Un día me vio llorando y me puso una llave en la mano, <b>«¿ves estos dientes?»</b>"
+  },
+  {
+   "foto": "key_pink",
+   "pos": "top",
+   "t": "«Suben y bajan, <b>si fuera lisa no abriría nada»</b>"
+  },
+  {
+   "foto": "window_silhouette",
+   "pos": "top",
+   "t": "Lo que hoy te raspa <b>es justo lo que mañana va a encajar</b>"
+  },
+  {
+   "foto": "light_forest",
+   "pos": "top",
+   "t": "Tus bajadas <b>también abren puertas</b>"
+  },
+  {
+   "foto": "sun_window",
+   "pos": "bottom",
+   "t": "A los que aman a Dios, <b>todas las cosas les ayudan a bien</b>",
+   "s": "Romanos 8:28",
+   "foot": "Guárdalo para tu próxima bajada"
+  }
+ ]
+}

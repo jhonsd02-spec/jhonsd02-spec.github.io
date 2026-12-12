@@ -1,0 +1,47 @@
+[
+ {
+  "n": "01",
+  "dia": "lun 14 dic",
+  "texto": "La ciudad duerme<br>y yo le sigo pidiendo a Dios<br><b>que cuide a los míos</b>",
+  "abajo": "¿Por quién oras esta noche?",
+  "fx": 0.78
+ },
+ {
+  "n": "02",
+  "dia": "mar 15 dic",
+  "texto": "Hay atardeceres que no son final,<br><b>son una pausa<br>para volver a empezar</b>",
+  "abajo": "Amén si lo crees"
+ },
+ {
+  "n": "03",
+  "dia": "mié 16 dic",
+  "texto": "No todo lo que pesa es castigo,<br><b>a veces es entrenamiento</b>",
+  "abajo": "Sigue subiendo, hermano",
+  "fx": 0.78
+ },
+ {
+  "n": "04",
+  "dia": "jue 17 dic",
+  "texto": "Gracias, Dios, por lo que me diste<br><b>y por lo que me quitaste a tiempo</b>",
+  "abajo": "¿Qué le agradeces hoy?"
+ },
+ {
+  "n": "05",
+  "dia": "vie 18 dic",
+  "texto": "Hay cosas que solo se sueltan<br><b>mirando el mar</b>",
+  "abajo": "¿Qué soltarías hoy?"
+ },
+ {
+  "n": "06",
+  "dia": "sáb 19 dic",
+  "texto": "Lealtad es estar<br><b>aunque no haya nada que ganar</b>",
+  "abajo": "Etiqueta a tu leal",
+  "fx": 0.6
+ },
+ {
+  "n": "07",
+  "dia": "dom 20 dic",
+  "texto": "Lo que costó subir<br><b>se disfruta distinto arriba</b>",
+  "abajo": "Esto apenas empieza"
+ }
+]
