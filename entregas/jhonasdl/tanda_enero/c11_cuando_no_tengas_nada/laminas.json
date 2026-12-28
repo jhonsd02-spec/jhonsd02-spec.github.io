@@ -1,0 +1,30 @@
+{
+ "marca": "JHONAS.DL",
+ "laminas": [
+  {
+   "t": "Cuando no tengas nada, <b>vas a saber quién está</b>",
+   "big": true
+  },
+  {
+   "t": "El que te presta sin preguntar,",
+   "s": "<b>y no te lo cobra en cada reunión</b>"
+  },
+  {
+   "t": "El que te llama cuando desapareces,",
+   "s": "<b>porque nota tu silencio</b>"
+  },
+  {
+   "t": "El que te dice la verdad en la cara,",
+   "s": "<b>aunque te duela, porque le importas</b>"
+  },
+  {
+   "t": "Esos son pocos,",
+   "s": "<b>y con pocos así basta</b>"
+  },
+  {
+   "t": "Cuida a los que se quedaron <b>cuando no tenías nada que dar</b>",
+   "s": "Esos te los mandó Dios",
+   "big": true
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "marca": "JHONAS.DL",
+ "laminas": [
+  {
+   "t": "Las batallas más duras <b>son las que nadie ve</b>",
+   "big": true
+  },
+  {
+   "t": "La que peleas a las 3 de la mañana,",
+   "s": "<b>mirando el techo sin poder dormir</b>"
+  },
+  {
+   "t": "La de llegar a casa sin plata,",
+   "s": "<b>y aun así decir que todo está bien</b>"
+  },
+  {
+   "t": "La de querer tirar la toalla,",
+   "s": "<b>y levantarte igual por los tuyos</b>"
+  },
+  {
+   "t": "Nadie te aplaude por esas,",
+   "s": "<b>pero son las que te hacen hombre</b>"
+  },
+  {
+   "t": "Lo que peleas en silencio, <b>Dios lo ve en público</b>",
+   "s": "No estás solo en esa pelea",
+   "big": true
+  }
+ ]
+}

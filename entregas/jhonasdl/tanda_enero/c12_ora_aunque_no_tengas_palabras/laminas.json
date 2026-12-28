@@ -1,0 +1,30 @@
+{
+ "marca": "JHONAS.DL",
+ "laminas": [
+  {
+   "t": "Ora aunque no te salgan <b>las palabras</b>",
+   "big": true
+  },
+  {
+   "t": "Dios entiende el suspiro,",
+   "s": "<b>y el silencio del que ya no sabe qué decir</b>"
+  },
+  {
+   "t": "No necesitas oraciones bonitas,",
+   "s": "<b>necesitas ser honesto</b>"
+  },
+  {
+   "t": "Dile que estás cansado,",
+   "s": "<b>que tienes miedo, que no entiendes</b>"
+  },
+  {
+   "t": "Él no se va a ir,",
+   "s": "<b>porque no se fue cuando tú te fuiste</b>"
+  },
+  {
+   "t": "A veces la oración más fuerte <b>es solo decir: aquí estoy</b>",
+   "s": "Y Él te responde: yo también",
+   "big": true
+  }
+ ]
+}
