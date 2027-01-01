@@ -1,0 +1,42 @@
+{
+ "marca": "JHONAS.DL",
+ "laminas": [
+  {
+   "t": "Este año no te deseo suerte, <b>te deseo esto</b>",
+   "big": true
+  },
+  {
+   "t": "Que tengas paz,",
+   "s": "<b>aunque no tengas todas las respuestas</b>"
+  },
+  {
+   "t": "Que duermas tranquilo,",
+   "s": "<b>sin deberle una explicación a nadie</b>"
+  },
+  {
+   "t": "Que en tu mesa haya poco o mucho,",
+   "s": "<b>pero siempre con los tuyos alrededor</b>"
+  },
+  {
+   "t": "Que te atrevas a empezar,",
+   "s": "<b>aunque nadie aplauda el primer paso</b>"
+  },
+  {
+   "t": "Que aprendas a decir que no,",
+   "s": "<b>sin sentirte culpable</b>"
+  },
+  {
+   "t": "Que vuelvas a reírte de verdad,",
+   "s": "<b>no solo para que no te pregunten</b>"
+  },
+  {
+   "t": "Y que cuando te caigas,",
+   "s": "<b>tengas a quién llamar</b>"
+  },
+  {
+   "t": "La suerte se acaba, <b>lo que Dios siembra en ti se queda</b>",
+   "s": "Que este año sea de raíz, no de suerte",
+   "big": true
+  }
+ ]
+}
