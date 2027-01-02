@@ -1,0 +1,30 @@
+{
+ "marca": "JHONAS.DL",
+ "laminas": [
+  {
+   "t": "Papá también se cansa, <b>solo que no lo dice</b>",
+   "big": true
+  },
+  {
+   "t": "Llega tarde y pregunta por las tareas,",
+   "s": "<b>aunque no le quede energía ni para comer</b>"
+  },
+  {
+   "t": "Dice que no tiene hambre,",
+   "s": "<b>para que a ustedes no les falte</b>"
+  },
+  {
+   "t": "Se hace el fuerte en la mesa,",
+   "s": "<b>y se desarma en el carro antes de entrar</b>"
+  },
+  {
+   "t": "No pide nada,",
+   "s": "<b>pero un gracias le arregla la semana</b>"
+  },
+  {
+   "t": "Si todavía tienes a tu papá, <b>llámalo hoy</b>",
+   "s": "Y si ya no está, honra lo que te enseñó",
+   "big": true
+  }
+ ]
+}

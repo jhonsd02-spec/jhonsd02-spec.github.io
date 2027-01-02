@@ -1,0 +1,30 @@
+{
+ "marca": "JHONAS.DL",
+ "laminas": [
+  {
+   "t": "No estás rendido, hermano, <b>estás cansado</b>",
+   "big": true
+  },
+  {
+   "t": "Cansado de dar más de lo que recibes,",
+   "s": "<b>de ser el fuerte de todos</b>"
+  },
+  {
+   "t": "Cansado de sonreír en la casa,",
+   "s": "<b>mientras por dentro sigues haciendo cuentas</b>"
+  },
+  {
+   "t": "Pero cansado no es vencido,",
+   "s": "<b>el que descansa también está luchando</b>"
+  },
+  {
+   "t": "Hasta Jesús se apartó a descansar,",
+   "s": "<b>no eres menos hombre por parar</b>"
+  },
+  {
+   "t": "Descansa hoy, <b>mañana vuelves con más fuerza</b>",
+   "s": "Dios no te pide que aguantes solo",
+   "big": true
+  }
+ ]
+}

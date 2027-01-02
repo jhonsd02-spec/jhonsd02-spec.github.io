@@ -1,0 +1,44 @@
+{
+ "marca": "JHONAS.DL",
+ "musica": "diciembre",
+ "laminas": [
+  {
+   "foto": "old_woman",
+   "pos": "top",
+   "t": "Le pregunté a doña Rosa, de 91 años, <b>de qué se arrepentía</b>",
+   "foot": "Desliza →"
+  },
+  {
+   "foto": "rain_glass",
+   "pos": "top",
+   "t": "«De lo que salió mal, de nada, <b>de lo que nunca intenté, de todo»</b>"
+  },
+  {
+   "foto": "cliff",
+   "pos": "top",
+   "t": "Miedo a fracasar, <b>miedo a perderlo todo</b>"
+  },
+  {
+   "foto": "mic_stage",
+   "pos": "top",
+   "t": "Miedo al qué dirán, <b>miedo al ridículo</b>"
+  },
+  {
+   "foto": "storm",
+   "pos": "top",
+   "t": "Miedo al rechazo, <b>miedo a equivocarte</b>"
+  },
+  {
+   "foto": "foggy_path",
+   "pos": "top",
+   "t": "Miedo a que se vayan, <b>miedo a empezar tarde</b>"
+  },
+  {
+   "foto": "walking",
+   "pos": "bottom",
+   "t": "El miedo dice que te cuida, <b>pero solo te deja mirando por la ventana</b>",
+   "s": "¿Cuál te está frenando?",
+   "foot": "Guárdalo"
+  }
+ ]
+}
